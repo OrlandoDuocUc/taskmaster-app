@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster - Gestión de Tareas</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tasks"></i>
+                <span>TaskMaster</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">
+                        <i class="fas fa-home"></i> Inicio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">
+                        <i class="fas fa-info-circle"></i> Acerca del Proyecto
+                    </a>
+                </li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Gestiona tus tareas de manera eficiente</h1>
+                <p>Una aplicación moderna para organizar tu día a día con tecnología de vanguardia</p>
+                <div class="tech-stack">
+                    <span class="tech-badge">Flask</span>
+                    <span class="tech-badge">Supabase</span>
+                    <span class="tech-badge">Render</span>
+                    <span class="tech-badge">Netlify</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Task Form -->
+            <section class="task-form-section">
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-plus-circle"></i> Crear Nueva Tarea</h2>
+                    </div>
+                    <form id="taskForm" class="task-form">
+                        <div class="form-group">
+                            <label for="taskTitle">Título de la tarea</label>
+                            <input type="text" id="taskTitle" name="title" placeholder="Ingresa el título..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="taskDescription">Descripción</label>
+                            <textarea id="taskDescription" name="description" placeholder="Describe tu tarea..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-save"></i> Crear Tarea
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Tasks List -->
+<section class="tasks-section">
+    <div class="card">
+        <div class="card-header">
+            <h2><i class="fas fa-list"></i> Mis Tareas</h2>
+            <div class="header-actions">
+                <button id="loadTasks" class="btn btn-primary">
+                    <i class="fas fa-download"></i> Cargar Tareas
+                </button>
+                <button id="refreshTasks" class="btn btn-secondary" style="display: none;">
+                    <i class="fas fa-sync-alt"></i> Actualizar
+                </button>
+            </div>
+        </div>
+        <div id="tasksContainer" class="tasks-container">
+            <div class="initial-state">
+                <i class="fas fa-cloud-download-alt"></i>
+                <h3>Tareas no cargadas</h3>
+                <p>Haz clic en "Cargar Tareas" para ver tus tareas desde el servidor</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TaskMaster - Demo Project. Desarrollado con <i class="fas fa-heart"></i> para aprendizaje.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/api.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

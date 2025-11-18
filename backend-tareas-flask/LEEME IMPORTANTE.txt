@@ -1,0 +1,91 @@
+# Backend de Tareas con Flask y Supabase
+
+Este proyecto es un backend para gestionar tareas, desarrollado con Flask y conectado a una base de datos en Supabase. Está desplegado en Render.
+
+---
+
+## **Estructura del proyecto**
+- `app.py`: Archivo principal con la lógica de la API.
+- `requirements.txt`: Lista de dependencias necesarias para ejecutar el proyecto.
+- `.env`: Archivo con las variables de entorno (no se sube a GitHub).
+- `.gitignore`: Archivo que excluye archivos sensibles y temporales.
+
+---
+
+## **Cómo hacer cambios en el backend**
+
+### **1. Clonar el repositorio**
+Si no tienes el proyecto localmente, clónalo desde GitHub:
+```bash
+git clone https://github.com/OrlandoDuocUc/backend-tareas-flask.git
+```
+
+### **2. Activar el entorno virtual**
+Si ya tienes un entorno virtual configurado:
+```bash
+venv\Scripts\activate
+```
+
+Si necesitas crear uno:
+```bash
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### **3. Hacer cambios en el código**
+Edita el archivo `app.py` o cualquier otro archivo necesario.
+
+### **4. Subir los cambios a GitHub**
+Ejecuta los siguientes comandos:
+```bash
+git add .
+git commit -m "Descripción de los cambios realizados"
+git push
+```
+
+Render detectará automáticamente los cambios y desplegará la nueva versión.
+
+---
+
+## **Variables de entorno**
+Asegúrate de configurar las siguientes variables en el archivo `.env`:
+- `SUPABASE_URL`: URL de tu proyecto en Supabase.
+- `SUPABASE_KEY`: Clave API de tu proyecto en Supabase.
+
+Estas variables también deben configurarse en el panel de Render.
+
+---
+
+## **Cómo probar el backend**
+1. Ejecuta el servidor localmente:
+   ```bash
+   python app.py
+   ```
+2. Prueba los endpoints con herramientas como Thunder Client o Postman:
+   - `GET /tasks`: Obtener todas las tareas.
+   - `POST /tasks`: Crear una nueva tarea.
+   - `PUT /tasks/<id>`: Actualizar una tarea.
+   - `DELETE /tasks/<id>`: Eliminar una tarea.
+
+---
+
+## **Despliegue en Render**
+El backend está desplegado en Render y disponible en la siguiente URL:
+```
+https://backend-tareas-flask.onrender.com
+```
+
+---
+
+## **Notas importantes**
+- **No subas el archivo `.env` a GitHub** (ya está excluido en `.gitignore`).
+- Si cambias la estructura del proyecto, asegúrate de actualizar el repositorio en GitHub y verificar que Render pueda desplegarlo correctamente.
+- Render suspende automáticamente el servicio si no recibe solicitudes por un tiempo. Esto no afecta el funcionamiento del backend.
+
+---
+
+## **Futuras mejoras**
+- Implementar autenticación para proteger los endpoints.
+- Validar los datos enviados al backend.
+- Optimizar el manejo de errores.

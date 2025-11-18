@@ -1,0 +1,11 @@
+Obtener URL y clave pública de Supabase.
+En el panel de tu proyecto en 
+Supabase, ve a:
+ Settings > API keys.
+Copia estos datos:
+Project URL (URL de tu proyecto Supabase)
+anon public (clave pública, la usarás para conectar desde el backend)
+
+anon public: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImpscmhwbXBheWxuaXpqbXlvb2t4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU3NTA1NzcsImV4cCI6MjA3MTMyNjU3N30.Ov_S0qnbCh3KHJK2FU2-Guco7J3ebtstJxOz6EoscQk
+
+Project URL: https://jlrhpmpaylnizjmyookx.supabase.co

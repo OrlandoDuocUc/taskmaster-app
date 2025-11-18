@@ -1,0 +1,26 @@
+﻿# Python / Flask
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.sqlite3
+
+# Frontend / tooling
+node_modules/
+dist/
+build/
+.parcel-cache/
+.cache/
+*.log
+
+# Editors / OS
+.idea/
+.DS_Store
+Thumbs.db
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat

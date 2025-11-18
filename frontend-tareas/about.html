@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acerca del Proyecto - TaskMaster</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-tasks"></i>
+                <span>TaskMaster</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i> Inicio
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link active">
+                        <i class="fas fa-info-circle"></i> Acerca del Proyecto
+                    </a>
+                </li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Content -->
+    <main class="about-content">
+        <div class="container">
+            <div class="about-hero">
+                <h1>TaskMaster: Un Proyecto de Demostración</h1>
+                <p class="lead">Una aplicación completa que demuestra la integración de tecnologías modernas para el desarrollo web full-stack.</p>
+            </div>
+
+            <!-- Project Overview -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-rocket"></i> ¿Qué es este proyecto?</h2>
+                </div>
+                <div class="card-content">
+                    <p>TaskMaster es una aplicación de gestión de tareas desarrollada como proyecto de demostración para mostrar las capacidades de desarrollo full-stack utilizando tecnologías modernas y servicios en la nube.</p>
+                    <p>Este proyecto sirve como ejemplo de cómo integrar diferentes servicios y tecnologías para crear una aplicación web completa, escalable y moderna.</p>
+                </div>
+            </section>
+
+            <!-- Tech Stack -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-code"></i> Stack Tecnológico</h2>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-icon frontend">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h3>Frontend</h3>
+                        <p><strong>HTML5, CSS3, JavaScript</strong></p>
+                        <p>Interfaz moderna y responsiva desarrollada con tecnologías web estándar, desplegada en Netlify para un rendimiento óptimo.</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon backend">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h3>Backend</h3>
+                        <p><strong>Flask (Python)</strong></p>
+                        <p>API REST desarrollada con Flask, proporcionando endpoints para operaciones CRUD sobre las tareas. Desplegada en Render.</p>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon database">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Base de Datos</h3>
+                        <p><strong>Supabase (PostgreSQL)</strong></p>
+                        <p>Base de datos en la nube con Supabase, proporcionando una solución escalable y segura para el almacenamiento de datos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Architecture -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-sitemap"></i> Arquitectura del Sistema</h2>
+                </div>
+                <div class="card-content">
+                    <div class="architecture-flow">
+                        <div class="arch-step">
+                            <div class="arch-icon netlify">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <h4>Netlify</h4>
+                            <p>Aloja el frontend estático con CDN global</p>
+                        </div>
+                        <div class="arch-arrow">→</div>
+                        <div class="arch-step">
+                            <div class="arch-icon render">
+                                <i class="fas fa-server"></i>
+                            </div>
+                            <h4>Render</h4>
+                            <p>Ejecuta el backend Flask con API REST</p>
+                        </div>
+                        <div class="arch-arrow">→</div>
+                        <div class="arch-step">
+                            <div class="arch-icon supabase">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>Supabase</h4>
+                            <p>Gestiona los datos en PostgreSQL</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Details -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-cloud"></i> Servicios Utilizados</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-header netlify">
+                            <i class="fas fa-globe"></i>
+                            <h3>Netlify</h3>
+                        </div>
+                        <ul>
+                            <li>Hosting gratuito para sitios estáticos</li>
+                            <li>CDN global para carga rápida</li>
+                            <li>Despliegue automático desde Git</li>
+                            <li>HTTPS gratuito</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-header render">
+                            <i class="fas fa-server"></i>
+                            <h3>Render</h3>
+                        </div>
+                        <ul>
+                            <li>Hosting para aplicaciones backend</li>
+                            <li>Suspensión automática (ahorro de recursos)</li>
+                            <li>Integración con GitHub</li>
+                            <li>750 horas gratuitas mensuales</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-header supabase">
+                            <i class="fas fa-database"></i>
+                            <h3>Supabase</h3>
+                        </div>
+                        <ul>
+                            <li>Base de datos PostgreSQL en la nube</li>
+                            <li>API REST automática</li>
+                            <li>Autenticación integrada</li>
+                            <li>Panel de administración web</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Features -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-star"></i> Características del Proyecto</h2>
+                </div>
+                <div class="card-content">
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <h4>Responsive Design</h4>
+                            <p>Funciona perfectamente en dispositivos móviles y desktop</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-palette"></i>
+                            <h4>Tema Dark/Light</h4>
+                            <p>Cambia entre tema claro y oscuro según tu preferencia</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-sync-alt"></i>
+                            <h4>Tiempo Real</h4>
+                            <p>Actualizaciones instantáneas de las tareas</p>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Seguro</h4>
+                            <p>Comunicación HTTPS y validación de datos</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section class="card">
+                <div class="card-header">
+                    <h2><i class="fas fa-envelope"></i> Propósito del Demo</h2>
+                </div>
+                <div class="card-content">
+                    <p>Este proyecto ha sido desarrollado como una demostración de las capacidades técnicas en el desarrollo full-stack, mostrando:</p>
+                    <ul>
+                        <li>Integración de múltiples servicios en la nube</li>
+                        <li>Desarrollo de APIs REST con Python y Flask</li>
+                        <li>Interfaces de usuario modernas y responsivas</li>
+                        <li>Manejo de bases de datos relacionales</li>
+                        <li>Despliegue y DevOps básico</li>
+                    </ul>
+                    <p class="demo-note">
+                        <i class="fas fa-info-circle"></i>
+                        <strong>Nota:</strong> Este es un proyecto de demostración. Los datos pueden ser eliminados periódicamente para mantener la base de datos limpia.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 TaskMaster - Demo Project. Desarrollado con <i class="fas fa-heart"></i> para aprendizaje.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/components.js"></script>
+    <script>
+        // Inicializar solo el theme toggle para la página about
+        initThemeToggle();
+    </script>
+</body>
+</html>
